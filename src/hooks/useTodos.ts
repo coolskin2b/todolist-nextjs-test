@@ -10,7 +10,6 @@ export function useTodos() {
     return storage.getTodos()
   })
   const [filter, setFilter] = useState<FilterType>('all')
-  const [isLoaded, setIsLoaded] = useState(true)
 
   // Save todos to localStorage when they change
   useEffect(() => {
@@ -66,7 +65,6 @@ export function useTodos() {
     toggleTodo,
     deleteTodo,
     clearCompleted,
-    stats,
-    isLoaded
+    stats
   }
 }
